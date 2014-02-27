@@ -8,5 +8,6 @@ Implement userId pick in login. This allows listing user's own questions.
 When selecting question from list, open first page having 
 * title
 * question text
-* buttons: open (webview), open in browser, see all questions of user <xxx>, vote up/down, follow
+* buttons: 
+  * open (webview), open in browser, see all questions of user <xxx>, vote up/down, follow
 Implemention vote and follow requires some javascript magic as it's not supported by the API.
