@@ -1,1 +1,2 @@
-Welcome to the unofficialtogether wiki!
+Welcome to the jolla2gether app wiki!
+
