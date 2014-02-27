@@ -9,5 +9,10 @@ When selecting question from list, open first page having
 * title
 * question text
 * buttons: 
-  * open (webview), open in browser, see all questions of user <xxx>, vote up/down, follow
-Implemention vote and follow requires some javascript magic as it's not supported by the API.
+  * open (webview) 
+  * open in browser 
+  * see all questions of user <xxx> 
+  * vote up/down 
+  * follow
+
+Implemention of vote and follow buttons requires some javascript magic as it's not supported by the API.
