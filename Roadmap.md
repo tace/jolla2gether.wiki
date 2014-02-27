@@ -18,3 +18,9 @@ When selecting question from list, open first page for quickly view more details
   * (share fb/twitter)?
 
 Implemention of vote and follow buttons requires some javascript magic as it's not supported by the API.
+
+### Tags page
+
+Not supported by API, needs javascript etc. stuff. Would be nice to be possible to click tag which would list questions with that tag.
+
+### 
