@@ -5,14 +5,16 @@ Implement userId pick in login. This allows listing user's own questions.
 * **STATUS:** Started and partly done
 
 ### Details page for questions
-When selecting question from list, open first page having 
-* title
+When selecting question from list, open first page for quickly view more details for the question. Page would contain following infos: 
+* title (in list view even this can be clipped)
 * question text
+* tags
 * buttons: 
   * open (webview) 
-  * open in browser 
+  * open in browser (native)
   * see all questions of user <xxx> 
   * vote up/down 
   * follow
+  * (share fb/twitter)?
 
 Implemention of vote and follow buttons requires some javascript magic as it's not supported by the API.
