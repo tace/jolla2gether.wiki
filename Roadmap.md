@@ -12,7 +12,7 @@ When selecting question from list, open first page for quickly view more details
 * buttons: 
   * open (webview) 
   * open in browser (native)
-  * see all questions of user <xxx> 
+  * see all questions of user <xxx> (user pic as button)
   * vote up/down 
   * follow
   * (share fb/twitter)?
