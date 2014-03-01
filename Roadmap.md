@@ -35,3 +35,11 @@ On search page add also possibility to add ignored tags. Again API does not supp
 
 Question would not be shown on list if containing ignored tag (even if same tag given in searched tags).
 
+### More usable Search/Filter/Sorting
+Maybe combine them all to one page to make it more efficient/quicker
+
+### Possibility to save own Search/Filter/Sorting criteria
+User's own saved search options to fast access always same "lists"  
+
+### Followed questions list to MyQuestionsPage
+If possible to implement (not supported by API). At least possible to direct browser/webview.
