@@ -1,3 +1,4 @@
 Welcome to the jolla2gether app wiki!
 
-See  [[Roadmap|Roadmap]]
+* [[Roadmap|Roadmap]] for future possible development ideas.
+* [[ReleaseNotes|ReleaseNotes]] is listing changes on each implemented version
