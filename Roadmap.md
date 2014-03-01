@@ -29,3 +29,9 @@ Not supported by API, needs javascript etc. stuff. Would be nice to be possible 
 
 ### Show questions of selected user on usersPage
 On Users listview selecting a user gives an option to to list user's questions.
+
+### Add ignored tags to Search
+On search page add also possibility to add ignored tags. Again API does not support this but it could be implemented dynamically (as closed questions currently) in question list.
+
+Question would not be shown on list if containing ignored tag (even if same tag given in searched tags).
+
