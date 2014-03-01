@@ -4,15 +4,19 @@ Here's simple roadmap and possible further development ideas for jolla2gether ap
 Implement userId pick in login. This allows listing user's own questions.
 * **STATUS:** Started and partly done
 
+### Closed icon on questions list
+Show some small icon to indicate if question is closed
+
 ### Details page for questions
 When selecting question from list, open first page for quickly view more details for the question. Page would contain following infos: 
 * title (in list view even this can be clipped)
 * question text
 * tags
+* icon/text if question is closed
 * buttons: 
   * open (webview) 
   * open in browser (native)
-  * see all questions of user <xxx> (user pic as button)
+  * see all questions of user <xxx>(author of the question) (user pic as button)
   * vote up/down 
   * follow
   * (share fb/twitter)?
@@ -23,4 +27,5 @@ Implemention of vote and follow buttons requires some javascript magic as it's n
 
 Not supported by API, needs javascript etc. stuff. Would be nice to be possible to click tag which would list questions with that tag.
 
-### 
+### Show questions of selected user on usersPage
+On Users listview selecting a user gives an option to to list user's questions.
