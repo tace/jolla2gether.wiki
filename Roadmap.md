@@ -43,3 +43,6 @@ User's own saved search options to fast access always same "lists"
 
 ### Followed questions list to MyQuestionsPage
 If possible to implement (not supported by API). At least possible to direct browser/webview.
+
+### Release notes page on startup
+Show release notes page (changes in this release) when starting the app, but just on the first time starting the app.
