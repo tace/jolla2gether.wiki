@@ -4,7 +4,7 @@ Jolla Together release notes
 * User's own questions page/list
 * More possible todos from [[Roadmap|Roadmap]]
 
-## 0.0.7
+# 0.0.7
 * Added pulldown menu item to open page in Sailfish default browser 
 * Release notes link added to About page
 * Page swiping disabled in webview. Only pulldown menu to go back to questions/users. According to user feedback on JollaStore.
