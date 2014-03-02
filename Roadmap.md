@@ -17,9 +17,9 @@ When selecting question from list, open first page for quickly view more details
   * open (webview) 
   * open in browser (native)
   * see all questions of user <xxx>(author of the question) (user pic as button)
-  * vote up/down 
-  * follow
-  * (share fb/twitter)?
+  * vote up/down (system icons)
+  * follow (system icon)
+  * (share fb/twitter)? (system icon)
 
 Implemention of vote and follow buttons requires some javascript magic as it's not supported by the API.
 
@@ -46,3 +46,5 @@ If possible to implement (not supported by API). At least possible to direct bro
 
 ### Release notes page on startup
 Show release notes page (changes in this release) when starting the app, but just on the first time starting the app.
+
+What about add release notes under about newpage?
