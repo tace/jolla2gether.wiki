@@ -17,6 +17,7 @@ When selecting question from list, open first page for quickly view more details
   * open (webview) 
   * open in browser (native)
   * see all questions of user <xxx>(author of the question) (user pic as button)
+  * Copy URL to clipboard
   * vote up/down (system icons)
   * follow (system icon)
   * (share fb/twitter)? (system icon)
