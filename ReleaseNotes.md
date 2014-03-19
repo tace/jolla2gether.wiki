@@ -3,6 +3,7 @@ Jolla Together release notes
 ## Next release
 * User's own questions page/list
 * Added up/down scroller (FancyScroller) for webview also to make it easier to browse up for pulldownmenu
+* [closed] text added to the front of closed questions title in questions list
 * More possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.7
