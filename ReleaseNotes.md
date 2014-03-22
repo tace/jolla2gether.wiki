@@ -3,7 +3,10 @@ Jolla Together release notes
 ## Next release
 * User's own questions page/list
 * Added up/down scroller (FancyScroller) for webview also to make it easier to browse up for pulldownmenu
-* [closed] text added to the front of closed questions title in questions list
+* [closed] and [answered] prefix text added to closed questions title in questions list
+* Question list title shows 2 lines of text (later added behind settings)
+* Fixed webview re-attach when user visits Jolla notification view and comes back to jolla2gether app
+* If webview was left open and returning back to jolla2gether app, webview now loaded back (previously app returned to question/user list). (Later added behind settings)
 * More possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.7
