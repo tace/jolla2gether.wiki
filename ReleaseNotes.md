@@ -8,6 +8,7 @@ Jolla Together release notes
 * Fixed webview re-attach when user visits Jolla notification view and comes back to jolla2gether app
 * If webview was left open and returning back to jolla2gether app, webview now loaded back (previously app returned to question/user list). (Later added behind settings)
 * Fixed bug: Refresh action on cover page made duplicated items to question view. Noticed when creating search criteria which limited questions list to just few questions.
+* Added warning text to AboutPage about being carefull with webview, since some users have been accidentally deleting own questions when using webview.
 * More possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.7
