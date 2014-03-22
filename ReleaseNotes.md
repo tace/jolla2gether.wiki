@@ -7,6 +7,7 @@ Jolla Together release notes
 * Question list title shows 2 lines of text (later added behind settings)
 * Fixed webview re-attach when user visits Jolla notification view and comes back to jolla2gether app
 * If webview was left open and returning back to jolla2gether app, webview now loaded back (previously app returned to question/user list). (Later added behind settings)
+* Fixed bug: Refresh action on cover page made duplicated items to question view. Noticed when creating search criteria which limited questions list to just few questions.
 * More possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.7
