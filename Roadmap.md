@@ -53,3 +53,4 @@ What about add release notes under about newpage?
 ### Application settings page
 Implement settings page to include e.g.
 * backNavigation enabled/disabled on webview (as there are users wanting it work differently). Using the whole Webview should be minimized when "details page for questions" is implemented.
+* Choose questions list format (one line, multiple lines) 
