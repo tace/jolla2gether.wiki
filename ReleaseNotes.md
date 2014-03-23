@@ -2,6 +2,8 @@ Jolla Together release notes
 
 ## Next release
 * User's own questions page/list
+* Combined Filter/Sort/Search questions pages to one page to make it easier and faster to make searches
+* Added ignored tags search to search page
 * Added up/down scroller (FancyScroller) for webview also to make it easier to browse up for pulldownmenu
 * [closed] and [answered] prefix text added to closed questions title in questions list
 * Question list title shows 2 lines of text (later added behind settings)
