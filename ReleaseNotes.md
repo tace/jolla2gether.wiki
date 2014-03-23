@@ -10,6 +10,7 @@ Jolla Together release notes
 * Fixed bug: Refresh action on cover page made duplicated items to question view. Noticed when creating search criteria which limited questions list to just few questions.
 * Added warning text to AboutPage about being carefull with webview, since some users have been accidentally deleting own questions when using webview.
 * All pages of application now supports landscape mode
+* Fixed bug where webview left attached in some pages when moving app to background (fixes power consumption)
 * More possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.7
