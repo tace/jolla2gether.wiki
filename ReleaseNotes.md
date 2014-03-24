@@ -1,7 +1,11 @@
 Jolla Together release notes
 
 ## Next release
-* User's own questions page/list
+* possible todos from [[Roadmap|Roadmap]]
+
+## 0.0.9
+* ReleaseDate in github: *24.03.2014*
+* User's own questions page/list added to questions page. For now lists all questions (authored and answered) by that user
 * Combined Filter/Sort/Search questions pages to one page to make it easier and faster to make searches
 * Added ignored tags search to search page
 * Added up/down scroller (FancyScroller) for webview also to make it easier to browse up for pulldownmenu
@@ -13,7 +17,6 @@ Jolla Together release notes
 * Added warning text to AboutPage about being carefull with webview, since some users have been accidentally deleting own questions when using webview.
 * All pages of application now supports landscape mode
 * Fixed bug where webview left attached in some pages when moving app to background (fixes power consumption)
-* More possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.7
 * Added pulldown menu item to open page in Sailfish default browser 
