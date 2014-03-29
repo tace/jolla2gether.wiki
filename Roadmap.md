@@ -1,12 +1,5 @@
 Here's simple roadmap and possible further development ideas for jolla2gether app.
 
-### My questions
-Implement userId pick in login. This allows listing user's own questions.
-* **STATUS:** Started and partly done
-
-### Closed icon on questions list
-Show some small icon to indicate if question is closed
-
 ### Details page for questions
 When selecting question from list, open first page for quickly view more details for the question. Page would contain following infos: 
 * title (in list view even this can be clipped)
