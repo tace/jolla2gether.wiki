@@ -1,6 +1,9 @@
 Jolla Together release notes
 
 ## Next release
+* Settings page added first with 2 settings:
+  * "Space used for question title" with options of 1 or 2 lines 
+  * "Swipe back from to questions list" with options of Disabled (Default) and Enabled.
 * possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.9
