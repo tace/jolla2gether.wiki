@@ -6,6 +6,12 @@ Jolla Together release notes
   * "Swipe back from to questions list" with options of Disabled (Default) and Enabled.
 * possible todos from [[Roadmap|Roadmap]]
 
+## 0.0.10
+* Settings page added with 3 settings:
+  * "Space used for question title" with options of 1 or 2 lines 
+  * "Swipe back from to questions list" with options of Disabled (Default) and Enabled.
+  * Keep/Reset existing search criteria on user's all questions page
+
 ## 0.0.9
 * ReleaseDate in github: *24.03.2014*
 * User's own questions page/list added to questions page. For now lists all questions (authored and answered) by that user
