@@ -21,9 +21,6 @@ Implemention of vote and follow buttons requires some javascript magic as it's n
 
 Not supported by API, needs javascript etc. stuff. Would be nice to be possible to click tag which would list questions with that tag.
 
-### Show questions of selected user on usersPage
-On Users listview selecting a user gives an option to to list user's questions.
-
 ### Possibility to save own Search/Filter/Sorting criteria
 User's own saved search options to fast access always same "lists"  
 
@@ -32,5 +29,8 @@ If possible to implement (not supported by API). At least possible to direct bro
 
 ### Release notes page on startup
 Show release notes page (changes in this release) when starting the app, but just on the first time starting the app.
+
+### User search improvement 
+API does not support searching users, try to implement with webview to get needed infos to normal listview when searching users.
 
 What about add release notes under about newpage?
