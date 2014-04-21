@@ -33,4 +33,3 @@ Show release notes page (changes in this release) when starting the app, but jus
 ### User search improvement 
 API does not support searching users, try to implement with webview to get needed infos to normal listview when searching users.
 
-What about add release notes under about newpage?
