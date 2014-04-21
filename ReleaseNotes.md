@@ -11,6 +11,13 @@ Jolla Together release notes
   * "Space used for question title" with options of 1 or 2 lines 
   * "Swipe back from to questions list" with options of Disabled (Default) and Enabled.
   * Keep/Reset existing search criteria on user's all questions page
+* Context menu (long press list item) added to all list views (Users list, Questions list) having menu options
+  * "Copy url" 
+    * Url address copied to system clipboard to use in any other app (twitter, email etc.) 
+  * "All <user>'s questions" 
+    * Opens all questions of given user. Within this new page own search criteria can be used and it's not affecting to search criteria of "main" question list 
+* Copy url option added also to webview pull down menu
+
 
 ## 0.0.9
 * ReleaseDate in github: *24.03.2014*
