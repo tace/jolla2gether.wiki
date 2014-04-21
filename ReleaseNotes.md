@@ -6,7 +6,7 @@ Jolla Together release notes
 ## 0.0.10
 * Settings page added with 3 settings:
   * "Space used for question title" with options of 1 or 2 lines 
-  * "Swipe back from to questions list" with options of Disabled (Default) and Enabled.
+  * "Swipe back to questions list" in webview with options of Disabled (Default) and Enabled.
   * Keep/Reset existing search criteria on user's all questions page
 * Context menu (long press list item) added to all list views (Users list, Questions list) having menu options
   * "Copy url" 
