@@ -14,7 +14,7 @@ Jolla Together release notes
 * Context menu (long press list item) added to all list views (Users list, Questions list) having menu options
   * "Copy url" 
     * Url address copied to system clipboard to use in any other app (twitter, email etc.) 
-  * "All <user>'s questions" 
+  * "All user's questions" 
     * Opens all questions of given user. Within this new page own search criteria can be used and it's not affecting to search criteria of "main" question list 
 * Copy url option added also to webview pull down menu
 
