@@ -4,6 +4,7 @@ Jolla Together release notes
 * possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.10
+ReleaseDate in github: *23.04.2014*
 * Settings page added with 3 settings:
   * "Space used for question title" with options of 1 or 2 lines 
   * "Swipe back to questions list" in webview with options of Disabled (Default) and Enabled.
@@ -12,12 +13,12 @@ Jolla Together release notes
   * "Copy url" 
     * Url address copied to system clipboard to use in any other app (twitter, email etc.) 
   * "All user's questions" 
-    * Opens all questions of given user. Within this new page own search criteria can be used and it's not affecting to search criteria of "main" question list 
+    * Opens all questions of the author of that question. Within this new page own search criteria can be used and it's not affecting to search criteria of "main" question list 
 * Copy url option added also to webview pull down menu
 
 
 ## 0.0.9
-* ReleaseDate in github: *24.03.2014*
+ReleaseDate in github: *24.03.2014*
 * User's own questions page/list added to questions page. For now lists all questions (authored and answered) by that user
 * Combined Filter/Sort/Search questions pages to one page to make it easier and faster to make searches
 * Added ignored tags search to search page
