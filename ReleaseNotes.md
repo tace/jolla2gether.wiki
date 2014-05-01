@@ -1,6 +1,11 @@
 Jolla Together release notes
 
 ## Next release
+* Search/Filter page changed to Dialog page to make it more Sailfish way. Accept search criteria by clicking left.
+* Settings page changed to Dialog to make it more Sailfish way.
+* User's sorting page changed to Dialog to make it more Sailfish way.
+* User's search page changed to Dialog to make it more Sailfish way.
+* Added "Back in webview" selection to webview pulldown menu to enable browsing back in history 
 * possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.10
