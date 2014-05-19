@@ -6,11 +6,8 @@ When selecting question from list, open first page for quickly view more details
 * question text
 * tags
 * icon/text if question is closed
-* buttons: 
-  * open (webview) 
-  * open in browser (native)
-  * see all questions of user <xxx>(author of the question) (user pic as button)
-  * Copy URL to clipboard
+* buttons or functionality: 
+  * open (webview) --> Swipe left to webview or click title text
   * vote up/down (system icons)
   * follow (system icon)
   * (share fb/twitter)? (system icon)
