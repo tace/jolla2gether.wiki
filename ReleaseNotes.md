@@ -1,6 +1,7 @@
 Jolla Together release notes
 
 ## Next release
+* BugFix: Not all imagelinks was correctly generated to questionViewpage, now all pics are shown
 * possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.11
