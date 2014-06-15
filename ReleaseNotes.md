@@ -4,6 +4,7 @@ Jolla Together release notes
 * BugFix: Not all imagelinks was correctly generated to questionViewpage, now all pics are shown
 * BugFix: User's question list shows questions as double
 * BugFix: Refresh from cover dublicates listed questions 
+* Removed Quick scrollers from all pages as Sailfish latest update supports it by default.
 * possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.11
