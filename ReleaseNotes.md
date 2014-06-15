@@ -2,6 +2,8 @@ Jolla Together release notes
 
 ## Next release
 * BugFix: Not all imagelinks was correctly generated to questionViewpage, now all pics are shown
+* BugFix: User's question list shows questions as double
+* BugFix: Refresh from cover dublicates listed questions 
 * possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.11
