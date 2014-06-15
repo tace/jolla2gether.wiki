@@ -5,6 +5,7 @@ Jolla Together release notes
 * BugFix: User's question list shows questions as double
 * BugFix: Refresh from cover dublicates listed questions 
 * Removed Quick scrollers from all pages as Sailfish latest update supports it by default.
+* Cover picture added
 * possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.11
