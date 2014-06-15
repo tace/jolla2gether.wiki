@@ -7,6 +7,7 @@ Jolla Together release notes
 * Removed Quick scrollers from all pages as Sailfish latest update supports it by default.
 * Cover picture added
 * Improved Users picture quality by adjusting avatar url to same size as in qml so qml do not need the scale it.
+* Increased the size of user picture on Users page.
 * possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.11
