@@ -1,6 +1,11 @@
 Jolla Together release notes
 
 ## Next release
+* possible todos from [[Roadmap|Roadmap]]
+
+## 0.0.12
+ReleaseDate in github: *TBD*
+
 * BugFix: Not all imagelinks was correctly generated to questionViewpage, now all pics are shown
 * BugFix: User's question list shows questions as double
 * BugFix: Refresh from cover dublicates listed questions 
@@ -8,7 +13,6 @@ Jolla Together release notes
 * Cover picture added
 * Improved Users picture quality by adjusting avatar url to same size as in qml so qml do not need the scale it.
 * Increased the size of user picture on Users page.
-* possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.11
 ReleaseDate in github: *02.06.2014*
