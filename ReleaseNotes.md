@@ -4,8 +4,9 @@ Jolla Together release notes
 * possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.12
-ReleaseDate in github: *TBD*
+ReleaseDate in github: *29.06.2014*
 
+* Answers and comments now also shown on questionViewpage. Together RSS feed used as askbot API does not support answers and comments.
 * BugFix: Not all imagelinks was correctly generated to questionViewpage, now all pics are shown
 * BugFix: User's question list shows questions as double
 * BugFix: Refresh from cover dublicates listed questions 
