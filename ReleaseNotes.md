@@ -7,9 +7,11 @@ Jolla Together release notes
 ReleaseDate in github: *29.06.2014*
 
 * Answers and comments now also shown on questionViewpage. Together RSS feed used as askbot API does not support answers and comments.
+* Added voting buttons (up-vote/down-vote) to question viewpage
 * BugFix: Not all imagelinks was correctly generated to questionViewpage, now all pics are shown
 * BugFix: User's question list shows questions as double
 * BugFix: Refresh from cover dublicates listed questions 
+* BugFix: "Tags" string now shown also when only ignored tags in the search 
 * Removed Quick scrollers from all pages as Sailfish latest update supports it by default.
 * Cover picture added
 * Improved Users picture quality by adjusting avatar url to same size as in qml so qml do not need the scale it.
