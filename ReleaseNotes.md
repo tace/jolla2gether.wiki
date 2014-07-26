@@ -3,6 +3,14 @@ Jolla Together release notes
 ## Next release
 * possible todos from [[Roadmap|Roadmap]]
 
+## 0.0.13
+ReleaseDate in github: *26.07.2014*
+
+* Added settings for font size
+  * Question list title font size
+  * Question view page text font size
+  * Question view page answers and comments section text font size
+
 ## 0.0.12
 ReleaseDate in github: *29.06.2014*
 
