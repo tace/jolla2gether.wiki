@@ -1,6 +1,16 @@
 Jolla Together release notes
 
 ## Next release
+ReleaseDate in github: *TBD*
+
+* Added tags to be shown also in question list (configurable in settings weather shown or not)
+* Added thin separator line between questions in question list (configurable in settings weather shown or not)
+* Time presentation in question list, answers and comments and users page simplified. Shown year, month, day, hour, min but only 2 of them according to time amount. This saves space in UI and makes it more easier to read.
+* Times (Asked/Updated) in question view page changed to actual date and time instead of duration values used e.g. in question list.
+* Removed rectangle borders from question list / question view page stats to simplify look. As there is also now tags presented with rectangles. Also made more space between stats trying to make UI more readable and better looking again.
+* Time and stats(votes/answers/views) text color changed to secondary color to make question title to show better
+* Moved votes stats in question view page between voting buttons. Changing timestamps made stats row too tight.
+
 * possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.13
