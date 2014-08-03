@@ -10,6 +10,7 @@ ReleaseDate in github: *TBD*
 * Removed rectangle borders from question list / question view page stats to simplify look. As there is also now tags presented with rectangles. Also made more space between stats trying to make UI more readable and better looking again.
 * Time and stats(votes/answers/views) text color changed to secondary color to make question title to show better
 * Moved votes stats in question view page between voting buttons. Changing timestamps made stats row too tight.
+* Tags rectangle rounded a bit
 
 * possible todos from [[Roadmap|Roadmap]]
 
