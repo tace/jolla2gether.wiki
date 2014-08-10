@@ -11,7 +11,8 @@ ReleaseDate in github: *TBD*
 * Time and stats(votes/answers/views) text color changed to secondary color to make question title to show better
 * Moved votes stats in question view page between voting buttons. Changing timestamps made stats row too tight.
 * Tags rectangle rounded a bit
-
+* Images changed also as clickable links in question test and answers/comments
+* Added "Copy to clipboard" and "Save image to gallery" (for images) options for clickable links
 * possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.13
