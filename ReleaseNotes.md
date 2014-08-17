@@ -13,6 +13,7 @@ ReleaseDate in github: *TBD*
 * Tags rectangle rounded a bit
 * Images changed also as clickable links in question test and answers/comments
 * Added "Copy to clipboard" and "Save image to gallery" (for images) options for clickable links
+* Fixed bug: Images with tooltip given did not show on question view page. Now fixed, see e.g. https://together.jolla.com/question/52550/text-field-and-keyboard-on-focus/
 * possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.13
