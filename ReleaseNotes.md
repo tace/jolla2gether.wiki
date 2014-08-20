@@ -15,6 +15,7 @@ ReleaseDate in github: *TBD*
 * Added "Copy to clipboard" and "Save image to gallery" (for images) options for clickable links
 * Fixed bug: Images with tooltip given did not show on question view page. Now fixed, see e.g. https://together.jolla.com/question/52550/text-field-and-keyboard-on-focus/
 * Added support for SVG images on question view page
+* BugFix: Voting asked to login (even if logged in) for the first question opened after app start. Now fixed!
 * possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.13
