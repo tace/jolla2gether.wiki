@@ -9,13 +9,14 @@ ReleaseDate in github: *TBD*
 * Times (Asked/Updated) in question view page changed to actual date and time instead of duration values used e.g. in question list.
 * Removed rectangle borders from question list / question view page stats to simplify look. As there is also now tags presented with rectangles. Also made more space between stats trying to make UI more readable and better looking again.
 * Time and stats(votes/answers/views) text color changed to secondary color to make question title to show better
-* Moved votes stats in question view page between voting buttons. Changing timestamps made stats row too tight.
+* Moved votes stats in question view page between voting buttons. 
 * Tags rectangle rounded a bit
 * Images changed also as clickable links in question test and answers/comments
 * Added "Copy to clipboard" and "Save image to gallery" (for images) options for clickable links
 * Fixed bug: Images with tooltip given did not show on question view page. Now fixed, see e.g. https://together.jolla.com/question/52550/text-field-and-keyboard-on-focus/
 * Added support for SVG images on question view page
 * BugFix: Voting asked to login (even if logged in) for the first question opened after app start. Now fixed!
+* Follow/Unfollow toggle button (favorite icon) added to question view page
 * possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.13
