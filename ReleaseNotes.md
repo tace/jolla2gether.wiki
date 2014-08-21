@@ -10,6 +10,7 @@ ReleaseDate in github: *TBD*
 * Removed rectangle borders from question list / question view page stats to simplify look. As there is also now tags presented with rectangles. Also made more space between stats trying to make UI more readable and better looking again.
 * Time and stats(votes/answers/views) text color changed to secondary color to make question title to show better
 * Moved votes stats in question view page between voting buttons. 
+* Reordered stats to VIEWS, ANSWERS, VOTES both on question list and question view page.
 * Tags rectangle rounded a bit
 * Images changed also as clickable links in question test and answers/comments
 * Added "Copy to clipboard" and "Save image to gallery" (for images) options for clickable links
