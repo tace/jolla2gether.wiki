@@ -1,21 +1,5 @@
 Here's simple roadmap and possible further development ideas for jolla2gether app.
 
-### Question view page
-**THIS IS MOSTLY DONE!** 
-When selecting question from list, open first page for view more details for the question. 
-Page would contain following infos: 
-* title 
-* question text
-* tags
-* Answers and comments
-* buttons or functionality: 
-  * open (webview) --> Swipe left to webview or click title text
-  * vote up/down
-  * follow **NOT DONE YET**
-  * (share fb/twitter)?? **NOT DONE YET**
-
-Implementation of vote and follow buttons requires some javascript magic as it's not supported by the API.
-
 ### Voting answers on question view page
 
 ### Sorting answers/comments (newest/oldest first) on question view page
