@@ -19,6 +19,7 @@ ReleaseDate in github: *TBD*
 * BugFix: Voting asked to login (even if logged in) for the first question opened after app start. Now fixed!
 * Follow/Unfollow toggle button (favorite icon) added to question view page
 * Increased size of voting buttons a bit and added more spacing between them.
+* Text search implemented on question view page
 * possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.13
