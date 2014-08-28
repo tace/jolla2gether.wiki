@@ -30,6 +30,3 @@ API does not support searching users, try to implement with webview to get neede
 ### Release notes page on startup
 Show release notes page (changes in this release) when starting the app, but just on the first time starting the app.
 
-### Visual improvements
-
-* Improve visual look of question list somehow
