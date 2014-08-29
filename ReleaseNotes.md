@@ -20,6 +20,7 @@ ReleaseDate in github: *TBD*
 * Follow/Unfollow toggle button (favorite icon) added to question view page
 * Increased size of voting buttons a bit and added more spacing between them.
 * Text search implemented on question view page
+* Added "Refresh" pulldown menu option to webview
 * possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.13
