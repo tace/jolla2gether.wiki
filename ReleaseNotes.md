@@ -3,6 +3,15 @@ Jolla Together release notes
 ## Next release
 ReleaseDate in github: *TBD*
 
+* Answers voting added
+* Comments upvoting added
+* User picture shown for answers + country flag if available
+* Accepted answer shown with green icon
+* Question author can accept/un-accept answers by clicking accept answer button
+* Follow/Unfollow toggle button (favorite icon) added to question view page
+* Text search added on question view page (pull down menu)
+* Now also images are clickable links in question/answer/comment text
+* Added "Copy to clipboard" and "Save image to gallery" (for images) options for clickable links
 * Added tags to be shown also in question list (configurable in settings weather shown or not)
 * Added thin separator line between questions in question list (configurable in settings weather shown or not)
 * Time presentation in question list, answers and comments and users page simplified. Shown year, month, day, hour, min but only 2 of them according to time amount. This saves space in UI and makes it more easier to read.
@@ -12,14 +21,10 @@ ReleaseDate in github: *TBD*
 * Moved votes stats in question view page between voting buttons. 
 * Reordered stats to VIEWS, ANSWERS, VOTES both on question list and question view page.
 * Tags rectangle rounded a bit
-* Images changed also as clickable links in question test and answers/comments
-* Added "Copy to clipboard" and "Save image to gallery" (for images) options for clickable links
 * Fixed bug: Images with tooltip given did not show on question view page. Now fixed, see e.g. https://together.jolla.com/question/52550/text-field-and-keyboard-on-focus/
-* Added support for SVG images on question view page
+* Added support for SVG images
 * BugFix: Voting asked to login (even if logged in) for the first question opened after app start. Now fixed!
-* Follow/Unfollow toggle button (favorite icon) added to question view page
 * Increased size of voting buttons a bit and added more spacing between them.
-* Text search implemented on question view page
 * Added "Refresh" pulldown menu option to webview
 * possible todos from [[Roadmap|Roadmap]]
 
