@@ -11,7 +11,7 @@ ReleaseDate in github: *TBD*
 * Follow/Unfollow toggle button (favorite icon) added to question view page
 * Text search added on question view page (pull down menu)
 * Now also images are clickable links in question/answer/comment text
-* Added "Copy to clipboard" and "Save image to gallery" (for images) options for clickable links
+* Added "Copy to clipboard" and "Save image to gallery" (for images) options for clickable links (Canvas bug correction needed from Jolla)
 * Added tags to be shown also in question list (configurable in settings weather shown or not)
 * Added thin separator line between questions in question list (configurable in settings weather shown or not)
 * Time presentation in question list, answers and comments and users page simplified. Shown year, month, day, hour, min but only 2 of them according to time amount. This saves space in UI and makes it more easier to read.
