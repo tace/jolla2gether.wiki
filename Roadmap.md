@@ -39,3 +39,5 @@ Currently "My questions" cannot be accessed as a first action as login informati
 
 #### Release notes page on startup
 Show release notes page (changes in this release) when starting the app, but just on the first time starting the app.
+
+#### Text selection to clipboard from any text 
