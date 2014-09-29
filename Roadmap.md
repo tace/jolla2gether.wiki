@@ -1,9 +1,10 @@
 Here's simple roadmap and possible further development ideas for jolla2gether app.
 
-### Voting answers on question view page
+### Answering and commenting from the app directly
+Currently writing answer or comment must be done in webview only.
 
-### Sorting answers/comments (newest/oldest first) on question view page
-Now they are in order oldest comment/answer first.
+### Show users own question and answered question sections on My questions page
+Currently just all questions are listed same way in listview no matter if question is asked by the user or answered by the user. 
 
 ### Collect tags for search on question view page
 By clicking tags. Would open new page where tags could be marked as 
@@ -27,6 +28,14 @@ User's own saved search options to fast access always same "lists". Own searches
 ### User search improvement 
 API does not support searching users, try to implement with webview to get needed infos to normal listview when searching users.
 
+### Sorting answers/comments (newest/oldest first) on question view page
+Now they are in order oldest comment/answer first.
+
+### Improved first page of app
+Show info already on first page and use buttons to access other pages instead of pull down menu.
+
+### Make user login already on app start
+Currently "My questions" cannot be accessed as a first action as login information only fetched when some of the question is opened (or login page)
+
 ### Release notes page on startup
 Show release notes page (changes in this release) when starting the app, but just on the first time starting the app.
-
