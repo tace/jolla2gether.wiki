@@ -26,6 +26,7 @@ ReleaseDate in github: *TBD*
 * BugFix: Voting asked to login (even if logged in) for the first question opened after app start. Now fixed!
 * Increased size of voting buttons a bit and added more spacing between them.
 * Added "Refresh" pulldown menu option to webview
+* Fix/improvement: User login information fetched now already on first page so user can go directly to "my questions" without neeeding first visit some question. In other words the notification "Please login..." is now show only when it's really needed i.e. user is not logged in.
 * possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.13
