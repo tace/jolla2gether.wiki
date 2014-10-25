@@ -27,6 +27,7 @@ ReleaseDate in github: *TBD*
 * Increased size of voting buttons a bit and added more spacing between them.
 * Added "Refresh" pulldown menu option to webview
 * Fix/improvement: User login information fetched now already on first page so user can go directly to "my questions" without neeeding first visit some question. In other words the notification "Please login..." is now show only when it's really needed i.e. user is not logged in.
+* First page look changed, login status shown and user's own pic show if logged in
 * possible todos from [[Roadmap|Roadmap]]
 
 ## 0.0.13
