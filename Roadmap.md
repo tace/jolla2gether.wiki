@@ -3,6 +3,10 @@ Here's simple roadmap and possible further development ideas for jolla2gether ap
 #### Answering and commenting from the app directly
 Currently writing answer or comment must be done in webview only.
 
+#### Followed questions page
+Would list all questions user is following (requires login).
+If possible to implement (not supported by API). Needs javascript on webview tricks.
+
 #### Show users own question and answered question sections on My questions page
 Currently just all questions are listed same way in listview no matter if question is asked by the user or answered by the user. 
 
@@ -18,10 +22,6 @@ Not supported by API, needs javascript etc. stuff. Would be nice to be possible 
 #### Favorite tags
 Any tags could be marked as favorite tag and then it would be saved to database to be used always when using jolla2gether. Favorite tags could be included to search criteria.
 
-#### Followed questions page
-Would list all questions user is following (requires login).
-If possible to implement (not supported by API). Needs javascript on webview tricks.
-
 #### Possibility to save own Search/Filter/Sorting criteria
 User's own saved search options to fast access always same "lists". Own searches would be saved to database to be available always.
 
@@ -33,9 +33,6 @@ Now they are in order oldest comment/answer first.
 
 #### Improved first page of app
 Show info already on first page and use buttons to access other pages instead of pull down menu.
-
-#### Make user login already on app start
-Currently "My questions" cannot be accessed as a first action as login information only fetched when some of the question is opened (or login page)
 
 #### Release notes page on startup
 Show release notes page (changes in this release) when starting the app, but just on the first time starting the app.
