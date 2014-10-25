@@ -38,3 +38,5 @@ Show info already on first page and use buttons to access other pages instead of
 Show release notes page (changes in this release) when starting the app, but just on the first time starting the app.
 
 #### Text selection to clipboard from any text 
+
+#### Open selected link in joll2gether app itself if link is link to another question
