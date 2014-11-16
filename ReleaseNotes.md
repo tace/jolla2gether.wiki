@@ -9,6 +9,7 @@ ReleaseDate in github: *TBD*
 * Accepted answer shown with green icon
 * Question author can accept/un-accept answers by clicking accept answer button
 * Follow/Unfollow toggle button (favorite icon) added to question view page
+* Followed questions listing added to questions page
 * Text search added on question view page (pull down menu)
 * Now also images are clickable links in question/answer/comment text
 * Added "Copy to clipboard" and "Save image to gallery" (for images) options for clickable links (Canvas bug correction needed from Jolla)
