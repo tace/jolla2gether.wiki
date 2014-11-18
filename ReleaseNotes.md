@@ -29,7 +29,7 @@ ReleaseDate in github: *TBD*
 * Added "Refresh" pulldown menu option to webview
 * Fix/improvement: User login information fetched now already on first page so user can go directly to "my questions" without neeeding first visit some question. In other words the notification "Please login..." is now show only when it's really needed i.e. user is not logged in.
 * First page look changed, login status shown and user's own pic show if logged in
-* possible todos from [[Roadmap|Roadmap]]
+>Known issues
 
 ## 0.0.13
 ReleaseDate in github: *26.07.2014*
