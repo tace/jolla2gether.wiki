@@ -3,12 +3,9 @@ Here's simple roadmap and possible further development ideas for jolla2gether ap
 #### Answering and commenting from the app directly
 Currently writing answer or comment must be done in webview only.
 
-#### Followed questions page
-Would list all questions user is following (requires login).
-If possible to implement (not supported by API). Needs javascript on webview tricks.
-
 #### Show users own question and answered question sections on My questions page
 Currently just all questions are listed same way in listview no matter if question is asked by the user or answered by the user. 
+Same for the any user's questions, or show only questions where user is an author.
 
 #### Collect tags for search on question view page
 By clicking tags. Would open new page where tags could be marked as 
