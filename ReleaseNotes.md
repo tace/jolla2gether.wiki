@@ -30,7 +30,9 @@ ReleaseDate in github: *TBD*
 * Fix/improvement: User login information fetched now already on first page so user can go directly to "my questions" without neeeding first visit some question. In other words the notification "Please login..." is now show only when it's really needed i.e. user is not logged in.
 * First page look changed, login status shown and user's own pic show if logged in
 
-### Known issues
+#### Known issues
+* Saving pictures to gallery may crash the app with Sailfish versions <= v1.0.8.21 Tahkalampi. Jolla has fixed this in Uitukka version.
+* 
 
 ## 0.0.13
 ReleaseDate in github: *26.07.2014*
