@@ -32,7 +32,10 @@ ReleaseDate in github: *TBD*
 
 #### Known issues
 * Saving pictures to gallery may crash the app with Sailfish versions <= v1.0.8.21 Tahkalampi. Jolla has fixed this in Uitukka version.
-* 
+* Answers/Comments loading does not work questions having more than 10 answers. I.e.
+    * Not all answers/comments data (Answer user pic, vote counts etc.) are loaded.
+    * Voting such answer/comment does not work. 
+* Some of the user's avatar pictures are not shown but instead default icon is shown. This is because of together API returns incorrect avatar urls. This will be fixed by Jolla in together server side. Together app may need update when server side changes has been done.
 
 ## 0.0.13
 ReleaseDate in github: *26.07.2014*
