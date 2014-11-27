@@ -29,13 +29,15 @@ ReleaseDate in github: *TBD*
 * Added "Refresh" pulldown menu option to webview
 * Fix/improvement: User login information fetched now already on first page so user can go directly to "my questions" without neeeding first visit some question. In other words the notification "Please login..." is now show only when it's really needed i.e. user is not logged in.
 * First page look changed, login status shown and user's own pic show if logged in
+* User's/My questions page changed: Added filter author/answered and also all questions loaded to get question count correct. This feature may be changed in future as number of questions raises too high to load all in the SilicaListView. Now some users has already ~200 own questions and also answered questions...
+* Avatar picture are now again show correctly. Fixed by Jolla in together server side API + small change accordingly to app.
+
 
 #### Known issues
 * Saving pictures to gallery may crash the app with Sailfish versions <= v1.0.8.21 Tahkalampi. Jolla has fixed this in Uitukka version.
 * Answers/Comments loading does not work questions having more than 10 answers. I.e.
     * Not all answers/comments data (Answer user pic, vote counts etc.) are loaded.
     * Voting such answer/comment does not work. 
-* Some of the user's avatar pictures are not shown but instead default icon is shown. This is because of together API returns incorrect avatar urls. This will be fixed by Jolla in together server side. Together app may need update when server side changes has been done.
 
 ## 0.0.13
 ReleaseDate in github: *26.07.2014*
