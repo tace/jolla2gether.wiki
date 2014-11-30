@@ -1,7 +1,7 @@
 Jolla Together release notes
 
-## Next release
-ReleaseDate in github: *TBD*
+## 0.0.14
+ReleaseDate in github: *30.11.2014*
 
 * Answers voting added
 * Comments upvoting added
@@ -13,6 +13,7 @@ ReleaseDate in github: *TBD*
 * Text search added on question view page (pull down menu)
 * Now also images are clickable links in question/answer/comment text
 * Added "Copy to clipboard" and "Save image to gallery" (for images) options for clickable links (Canvas bug correction needed from Jolla)
+* TJC links can be now opened with jolla2gether app
 * Added tags to be shown also in question list (configurable in settings weather shown or not)
 * Added thin separator line between questions in question list (configurable in settings weather shown or not)
 * Time presentation in question list, answers and comments and users page simplified. Shown year, month, day, hour, min but only 2 of them according to time amount. This saves space in UI and makes it more easier to read.
@@ -31,7 +32,6 @@ ReleaseDate in github: *TBD*
 * First page look changed, login status shown and user's own pic show if logged in
 * User's/My questions page changed: Added filter author/answered and also all questions loaded to get question count correct. This feature may be changed in future as number of questions raises too high to load all in the SilicaListView. Now some users has already ~200 own questions and also answered questions...
 * Avatar picture are now again show correctly. Fixed by Jolla in together server side API + small change accordingly to app.
-
 
 #### Known issues
 * Saving pictures to gallery may crash the app with Sailfish versions <= v1.0.8.21 Tahkalampi. Jolla has fixed this in Uitukka version.
