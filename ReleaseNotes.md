@@ -1,5 +1,10 @@
 Jolla Together release notes
 
+## Next release
+* Improved TJC links detection, also links without last slash picked.
+* Allowed all orientiations of link dialog page and centered picture
+
+
 ## 0.0.14
 ReleaseDate in github: *30.11.2014*
 
