@@ -1,6 +1,8 @@
 Jolla Together release notes
 
 ## Next release
+* Webview problems in Update10 (login/voting/loading answers etc.). Added clearing of the webview cache, because Qt 5.2 WebView chokes on caches from older Qt versions.
+* Fix: Comments and answers timestamps are show again. (Qt5.2 problem in update10 https://bugreports.qt-project.org/browse/QTBUG-38011): 
 * Improved TJC links detection, also links without last slash picked.
 * Allowed all orientiations of link dialog page and centered picture
 
