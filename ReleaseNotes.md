@@ -5,7 +5,7 @@ Jolla Together release notes
 * Allowed all orientiations of link dialog page and centered picture
 
 
-## 0.0.14
+## 0.14
 ReleaseDate in github: *30.11.2014*
 
 * Answers voting added
@@ -44,7 +44,7 @@ ReleaseDate in github: *30.11.2014*
     * Not all answers/comments data (Answer user pic, vote counts etc.) are loaded.
     * Voting such answer/comment does not work. 
 
-## 0.0.13
+## 0.13
 ReleaseDate in github: *26.07.2014*
 
 * Added settings for font size
@@ -52,7 +52,7 @@ ReleaseDate in github: *26.07.2014*
   * Question view page text font size
   * Question view page answers and comments section text font size
 
-## 0.0.12
+## 0.12
 ReleaseDate in github: *29.06.2014*
 
 * Answers and comments now also shown on questionViewpage. Together RSS feed used as askbot API does not support answers and comments.
@@ -66,7 +66,7 @@ ReleaseDate in github: *29.06.2014*
 * Improved Users picture quality by adjusting avatar url to same size as in qml so qml do not need the scale it.
 * Increased the size of user picture on Users page.
 
-## 0.0.11
+## 0.11
 ReleaseDate in github: *02.06.2014*
 
 * Added new "question view page" to open question for quick reading. 
@@ -78,7 +78,7 @@ ReleaseDate in github: *02.06.2014*
 * User's sorting page changed to Dialog to make it more Sailfish way.
 * User's search page changed to Dialog to make it more Sailfish way.
 
-## 0.0.10
+## 0.10
 ReleaseDate in github: *23.04.2014*
 * Settings page added with 3 settings:
   * "Space used for question title" with options of 1 or 2 lines 
@@ -92,7 +92,7 @@ ReleaseDate in github: *23.04.2014*
 * Copy url option added also to webview pull down menu
 
 
-## 0.0.9
+## 0.9
 ReleaseDate in github: *24.03.2014*
 * User's own questions page/list added to questions page. For now lists all questions (authored and answered) by that user
 * Combined Filter/Sort/Search questions pages to one page to make it easier and faster to make searches
@@ -107,11 +107,11 @@ ReleaseDate in github: *24.03.2014*
 * All pages of application now supports landscape mode
 * Fixed bug where webview left attached in some pages when moving app to background (fixes power consumption)
 
-## 0.0.7
+## 0.7
 * Added pulldown menu item to open page in Sailfish default browser 
 * Release notes link added to About page
 * Page swiping disabled in webview. Only pulldown menu to go back to questions/users. According to user feedback on JollaStore.
 * Quick up/down icon (FancyScoller) changed to transparent color to unify it other Sailfish apps. See [[Issue2|https://github.com/tace/jolla2gether/issues/2]]
 
-## 0.0.6
+## 0.6
 * First release published to Jolla Store
