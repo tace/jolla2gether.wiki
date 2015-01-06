@@ -1,5 +1,10 @@
 Jolla Together release notes
 
+## x.xx
+ReleaseDate in github: *TBD*
+
+* Timestamp bugfix for answers and comments section. Time was shown 2 hours (timezone) in future causing e.g. time missing from latest answers/comments (as duration would have been negative).
+
 ## 0.15
 ReleaseDate in github: *21.12.2014*
 
