@@ -6,6 +6,7 @@ ReleaseDate in github: *TBD*
 * Timestamp bugfix for answers and comments section. Time was shown 2 hours (timezone) in future causing e.g. time missing from latest answers/comments (as duration would have been negative).
 * General timestamp bugfix for time duration times. Number of days value was calculated wrongly for over year old timestamps.
 * Return to first page after login even if swipe back from webview is disabled in settings
+* Fixed bug on loading questions when any client side filter enabled (closed,answered,ignored tag) and too many questions filtered leaving too few questions in view which prevents loading more pages.
 
 ## 0.15
 ReleaseDate in github: *21.12.2014*
