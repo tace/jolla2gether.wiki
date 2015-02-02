@@ -7,6 +7,7 @@ ReleaseDate in github: *TBD*
 * General timestamp bugfix for time duration times. Number of days value was calculated wrongly for over year old timestamps.
 * Return to first page after login even if swipe back from webview is disabled in settings
 * Fixed bug on loading questions when any client side filter enabled (closed,answered,ignored tag) and too many questions filtered leaving too few questions in view which prevents loading more pages.
+* Fixed tags visibility in search criteria and removed group number from cover https://github.com/tace/jolla2gether/commit/bd076eecd7ec252590960b74b500842c0dc9f8bf
 
 ## 0.15
 ReleaseDate in github: *21.12.2014*
