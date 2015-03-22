@@ -9,6 +9,7 @@ ReleaseDate in github: *TBD*
 * Fixed bug on loading questions when any client side filter enabled (closed,answered,ignored tag) and too many questions filtered leaving too few questions in view which prevents loading more pages.
 * Fixed tags visibility in search criteria and removed group number from cover
 * Improved user search to list search results to list view to enable asking of users questions.
+* Fixed notification text when pressing vote button to vote down when already voted down.
 
 ## 0.15
 ReleaseDate in github: *21.12.2014*
