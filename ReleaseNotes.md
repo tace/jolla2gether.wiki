@@ -10,6 +10,7 @@ ReleaseDate in github: *TBD*
 * Fixed tags visibility in search criteria and removed group number from cover
 * Improved user search to list search results to list view to enable asking of users questions.
 * Fixed notification text when pressing vote button to vote down when already voted down.
+* Fixed votingUP button position in landscape mode (not anymore overlapping with user picture)
 
 ## 0.15
 ReleaseDate in github: *21.12.2014*
