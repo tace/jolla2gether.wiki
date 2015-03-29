@@ -11,6 +11,7 @@ ReleaseDate in github: *TBD*
 * Improved user search to list search results to list view to enable asking of users questions.
 * Fixed notification text when pressing vote button to vote down when already voted down.
 * Fixed votingUP button position in landscape mode (not anymore overlapping with user picture)
+* QuestionList index updated (title show with hightlight color) also if context menu actions selected for the question.
 
 ## 0.15
 ReleaseDate in github: *21.12.2014*
