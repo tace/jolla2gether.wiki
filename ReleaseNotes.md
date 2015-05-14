@@ -12,6 +12,7 @@ ReleaseDate in github: *TBD*
 * Fixed notification text when pressing vote button to vote down when already voted down.
 * Fixed votingUP button position in landscape mode (not anymore overlapping with user picture)
 * QuestionList index updated (title show with hightlight color) also if context menu actions selected for the question.
+* [closed][answered] text added also to opened question page
 
 ## 0.15
 ReleaseDate in github: *21.12.2014*
