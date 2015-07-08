@@ -7,7 +7,7 @@ ReleaseDate in github: *TBD*
     * On any page exit with ***Esc***
     * On any page ***Arrow up/down*** to browse lists or move on page
     * On pages having lists ***Enter*** to select list item
-    * On pages where search applicable ***Ctrl+f*** to open find (Questions, Users and page search on questionview page.)
+    * On pages where search applicable ***Ctrl+f*** to open search (Questions, Users and page search on questionview page.)
     * On first page: ***Ctrl+q*** to open Questions page
     * On first page: ***Ctrl+u*** to open Users page
     * On first page: ***Ctrl+s*** to open Settings page
