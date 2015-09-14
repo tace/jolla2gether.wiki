@@ -21,6 +21,7 @@ ReleaseDate in github: *TBD*
 * Fixed votingUP button position in landscape mode (not anymore overlapping with user picture)
 * QuestionList index updated (title show with hightlight color) also if context menu actions selected for the question.
 * [closed][answered] text added also to opened question page
+* Added prevention (info banner) of voting own posts question/answer/comment
 
 ## 0.15
 ReleaseDate in github: *21.12.2014*
