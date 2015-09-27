@@ -11,6 +11,11 @@ ReleaseDate in github: *TBD*
     * On first page: ***Ctrl+q*** to open Questions page
     * On first page: ***Ctrl+u*** to open Users page
     * On first page: ***Ctrl+s*** to open Settings page
+* Sorting added for comments/answers
+* Comments and answers separated to own sections and answer opened to own page (with related comments)
+* Performance improvements for loading comments/answers, no more stuck of app as loaded in background
+* New look of voting/follow buttons, to be usable in Jolla tablet also
+* Bigger Like button for comments to be usable in Jolla Tablet also
 * Timestamp bugfix for answers and comments section. Time was shown 2 hours (timezone) in future causing e.g. time missing from latest answers/comments (as duration would have been negative).
 * General timestamp bugfix for time duration times. Number of days value was calculated wrongly for over year old timestamps.
 * Return to first page after login even if swipe back from webview is disabled in settings
