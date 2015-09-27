@@ -1,6 +1,6 @@
 Jolla Together release notes
 
-## x.xx
+## 0.18
 ReleaseDate in github: *TBD*
 
 * Added basic TOHKBD support including:
