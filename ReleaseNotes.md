@@ -4,6 +4,7 @@ Jolla Together release notes
 ReleaseDate in github: *TBD*
 
 * Fixed questionlist sizing problem when using different font sizes with Tablet
+* Swiping back from Webview now happens only if in the left edge of the Webview page (even if zoomed in)
 
 ## 0.18
 ReleaseDate in github: *27.09.2015*
