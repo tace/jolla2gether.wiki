@@ -3,6 +3,7 @@ Jolla Together release notes
 ## x.xx
 ReleaseDate in github: *TBD*
 
+* Fixed Opening links on jolla2gether app from AnswerPage: https://github.com/tace/jolla2gether/issues/11
 * Fixed questionlist sizing problem when using different font sizes with Tablet
 * Swiping back from Webview now happens only if in the left edge of the Webview page (even if zoomed in)
 
