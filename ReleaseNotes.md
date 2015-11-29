@@ -1,5 +1,10 @@
 Jolla Together release notes
 
+## x.xx
+ReleaseDate in github: *TBD*
+
+* Fixed questionlist sizing problem when using different font sizes with Tablet
+
 ## 0.18
 ReleaseDate in github: *27.09.2015*
 
