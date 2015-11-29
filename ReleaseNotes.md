@@ -1,7 +1,7 @@
 Jolla Together release notes
 
 ## 0.18
-ReleaseDate in github: *TBD*
+ReleaseDate in github: *27.09.2015*
 
 * Added basic TOHKBD support including:
     * On any page exit with ***Esc***
