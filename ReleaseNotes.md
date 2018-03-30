@@ -1,8 +1,9 @@
 Jolla Together release notes
 
-## x.xx
-ReleaseDate in github: *TBD*
+## 0.19
+ReleaseDate in github: *30.03.2018*
 
+* Fixed #12
 * Added hint animation to login page to make it more clear how to login.
 * Swiping back from Webview now happens only if in the left edge of the Webview page (even if zoomed in)
 * Fixed Opening links on jolla2gether app from AnswerPage: https://github.com/tace/jolla2gether/issues/11
